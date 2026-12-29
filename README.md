@@ -3,113 +3,106 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/readme/hero-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/readme/hero-light.svg">
-  <img src="assets/readme/hero-light.svg" alt="Anil Badiger, CSE student and college mini-project creator, with an orbital FoodieHub artwork." width="1200">
+  <img src="assets/readme/hero-light.svg" alt="Anil Badiger — Diploma CSE student and HTML/CSS developer, building 3D healthcare experiences." width="1200">
 </picture>
 
-## Links
+[GitHub Profile](https://github.com/badigeranil16) · [MediCare Plus Repository](https://github.com/badigeranil16/badigeranil19) · Personal Live Portfolio: **add verified URL** · Personal Email: **add verified address**
 
-- [GitHub](https://github.com/badigeranil16)
-- [This repository](https://github.com/badigeranil16/badigeranil16)
-- Personal live portfolio: **add link**
-- Personal email: **add address**
-- LinkedIn: **add profile**
-- Instagram / other social: **add link**
+## Intro
 
-## Short intro
+I am **Anil Badiger**, a Diploma Computer Science and Engineering student at Government Polytechnic, Sadalga. The verified source currently shows my **MediCare Plus 3D Animated Hospital Website**, a responsive HTML5/CSS3 front-end mini project built as a premium international healthcare interface.
 
-Anil Badiger is a Computer Science and Engineering student at Government Polytechnic, Sadalga. The verified source currently shows one college mini project: **FoodieHub**, a responsive 3D online food ordering demonstration built with HTML5 and CSS3.
-
-The project uses 3D CSS transforms, floating and rotating elements, glassmorphism cards, responsive layouts and HTML ordering forms. It is a frontend-only demonstration; the ordering form does not process actual orders or payments.
+The project uses floating doctor artwork, 3D cards, glassmorphism, animated medical icons, department pages and a frontend-only appointment demonstration. It is a diploma mini project; the appointment form does not submit or store real appointments.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/readme/divider-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/readme/divider-light.svg">
-  <img src="assets/readme/divider-light.svg" alt="Orbital section divider." width="1200">
+  <img src="assets/readme/divider-light.svg" alt="Emerald circuit section divider." width="1200">
 </picture>
 
-## Featured project
+## Featured Project
 
-<a href="https://github.com/badigeranil16/badigeranil16">
+<a href="https://github.com/badigeranil16/badigeranil19">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/project-foodiehub-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/readme/project-foodiehub-light.svg">
-    <img src="assets/readme/project-foodiehub-light.svg" alt="FoodieHub 3D online ordering project card with a burger orbit illustration." width="1200">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/project-medicare-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/readme/project-medicare-light.svg">
+    <img src="assets/readme/project-medicare-light.svg" alt="MediCare Plus project card — 3D animated hospital website built with HTML5 and CSS3." width="600">
   </picture>
 </a>
 
-### FoodieHub — 3D Online Food Ordering Website
+### MediCare Plus — 3D Animated Hospital Website
 
-**Result:** A futuristic, responsive frontend ordering demonstration with a complete food menu, offers, ordering form and contact section.  
-**Built with:** HTML5, CSS3, responsive layouts, CSS 3D transforms, glassmorphism and HTML forms.  
-**Project type:** College mini project.  
+**Result:** A premium, responsive seven-page hospital experience with floating doctor artwork, 3D cards, glassmorphism, animated medical icons and a frontend-only appointment demonstration.  
+**Built with:** HTML5, CSS3, responsive layouts, CSS keyframes, perspective, preserve-3d, rotateX/rotateY, translateZ, scale and reduced-motion accessibility.  
+**Project type:** Diploma Mini Project.  
 **Student:** Anil Badiger.  
 **College:** Government Polytechnic, Sadalga.  
 **Department:** Computer Science and Engineering.  
-**Live site:** **add verified live URL**  
-**Repository:** [badigeranil16/badigeranil16](https://github.com/badigeranil16/badigeranil16)
+**Live site:** Not found in the current source.  
+**Repository:** [badigeranil16/badigeranil19](https://github.com/badigeranil16/badigeranil19)
 
-Additional projects: **add 2-3 verified project names, live URLs and repositories**.
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/divider-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/readme/divider-light.svg">
-  <img src="assets/readme/divider-light.svg" alt="Orbital section divider." width="1200">
-</picture>
-
-## Technology orbit
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/tech-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/readme/tech-light.svg">
-  <img src="assets/readme/tech-light.svg" alt="Creative orbit showing HTML5, CSS3, responsive CSS, 3D transforms, glassmorphism and ordering forms." width="900">
-</picture>
-
-The verified source demonstrates:
-
-- HTML5 structure and semantic sections
-- CSS3 styling and animation
-- Responsive CSS layouts
-- CSS perspective, 3D transforms and preserved 3D
-- Glassmorphism and layered shadows
-- HTML ordering and contact forms
-- CSS-only mobile navigation
-
-Other skills: **add verified skills from a personal portfolio source**.
+Additional verified projects: **add 2–3 project names, results, technologies and live/repository URLs**.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/readme/divider-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/readme/divider-light.svg">
-  <img src="assets/readme/divider-light.svg" alt="Orbital section divider." width="1200">
+  <img src="assets/readme/divider-light.svg" alt="Emerald circuit section divider." width="1200">
 </picture>
 
-## Experience highlights
+## Tech Stack
 
-- **College mini project:** FoodieHub — 3D Online Food Ordering Website.
-- **Current education:** Computer Science and Engineering at Government Polytechnic, Sadalga.
-- **Employment / internships:** **add verified employers, roles and dates**
-- **Education dates / graduation:** **add verified dates**
-- **Achievements / certifications:** **add verified items**
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/stack-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/readme/stack-light.svg">
+  <img src="assets/readme/stack-light.svg" alt="Verified technology stack: HTML5, CSS3, responsive design, CSS animation, 3D transforms and reduced-motion accessibility." width="1200">
+</picture>
+
+- **HTML5:** seven separate pages with semantic structure.
+- **CSS3:** shared stylesheet, gradients, glassmorphism, shadows, transitions and keyframes.
+- **3D/CSS motion:** perspective, preserve-3d, rotateX/rotateY, translateZ, scale and floating animations.
+- **Responsive design:** desktop, tablet and mobile layouts.
+- **Accessibility:** `prefers-reduced-motion` support.
+- **Not evidenced:** JavaScript, React, Bootstrap, backend, database or deployment.
+- **Other skills:** Add only verified skills from a personal portfolio source.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/readme/divider-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/readme/divider-light.svg">
-  <img src="assets/readme/divider-light.svg" alt="Orbital section divider." width="1200">
+  <img src="assets/readme/divider-light.svg" alt="Emerald circuit section divider." width="1200">
+</picture>
+
+## Experience Highlights
+
+- **Diploma Mini Project:** MediCare Plus 3D Animated Hospital Website.
+- **Education:** Government Polytechnic, Sadalga — Computer Science and Engineering.
+- **Project role:** Student Name listed as Anil Badiger; Project Type listed as Diploma Mini Project.
+- **Work experience:** Not found in the current source.
+- **Employers, internships and dates:** Not found.
+- **Additional education dates or degree year:** Not found.
+- **Achievements / certifications:** Not found.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/divider-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/readme/divider-light.svg">
+  <img src="assets/readme/divider-light.svg" alt="Emerald circuit section divider." width="1200">
 </picture>
 
 ## Contact
 
 - GitHub: [github.com/badigeranil16](https://github.com/badigeranil16)
+- MediCare Plus repository: [github.com/badigeranil16/badigeranil19](https://github.com/badigeranil16/badigeranil19)
 - College: Government Polytechnic, Sadalga
 - Department: Computer Science and Engineering
 - Personal email: **add verified address**
 - Phone: **add verified number**
 - LinkedIn: **add verified profile**
 - Location: **add verified city / state**
+- Instagram / other social: **add verified link**
 
-The FoodieHub website contains demo contact details (`hello@foodiehub.demo`, `+91 98765 43210`) and demo customer reviews. Those are project placeholders, not verified personal contact details.
+The appointment form and contact form in MediCare Plus are frontend demonstrations only. They do not submit or store real appointments or messages.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/readme/footer-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/readme/footer-light.svg">
-  <img src="assets/readme/footer-light.svg" alt="Anil Badiger orbital footer with CSE student and college mini-project creator details." width="1200">
+  <img src="assets/readme/footer-light.svg" alt="Anil Badiger profile footer — Diploma CSE student and HTML/CSS developer." width="1200">
 </picture>

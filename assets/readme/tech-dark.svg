@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" role="img" aria-labelledby="title desc">
+  <title id="title">FoodieHub technology orbit</title><desc id="desc">A creative orbit of verified technologies used by the FoodieHub project.</desc>
+  <defs><style>.t{font-family:Arial,sans-serif}.node{fill:#17152d;stroke:#b99cff;stroke-width:2}.core{fill:#32105e}.ring{fill:none;stroke:#4169ff;stroke-width:2;opacity:.75}.spin{transform-origin:450px 200px;animation:spin 22s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style></defs>
+  <rect width="900" height="400" fill="#100b22"/><text x="45" y="55" class="t" font-size="28" font-weight="900" fill="#fff">TECHNOLOGY ORBIT</text><text x="45" y="82" class="t" font-size="15" fill="#ddd7e9">Verified skills from the FoodieHub source</text>
+  <circle cx="450" cy="215" r="120" class="ring"/><circle cx="450" cy="215" r="72" class="ring" stroke="#b99cff" opacity=".45"/>
+  <g class="spin"><circle cx="450" cy="95" r="9" fill="#4169ff"/><circle cx="563" cy="272" r="7" fill="#b99cff"/><circle cx="335" cy="274" r="7" fill="#4169ff"/></g>
+  <circle cx="450" cy="215" r="50" class="core"/><text x="450" y="210" text-anchor="middle" class="t" font-size="17" font-weight="700" fill="#fff">HTML5</text><text x="450" y="232" text-anchor="middle" class="t" font-size="17" font-weight="700" fill="#b99cff">+ CSS3</text>
+  <g class="node"><rect x="80" y="145" width="190" height="62" rx="18"/><text x="175" y="181" text-anchor="middle" class="t" font-size="18" font-weight="700" fill="#b99cff">RESPONSIVE CSS</text></g>
+  <g class="node"><rect x="630" y="145" width="190" height="62" rx="18"/><text x="725" y="181" text-anchor="middle" class="t" font-size="18" font-weight="700" fill="#b99cff">3D TRANSFORMS</text></g>
+  <g class="node"><rect x="80" y="285" width="190" height="62" rx="18"/><text x="175" y="321" text-anchor="middle" class="t" font-size="18" font-weight="700" fill="#b99cff">GLASSMORPHISM</text></g>
+  <g class="node"><rect x="630" y="285" width="190" height="62" rx="18"/><text x="725" y="321" text-anchor="middle" class="t" font-size="18" font-weight="700" fill="#b99cff">ORDERING FORMS</text></g>
+  <path d="M270 176h72M558 176h72M270 316h72M558 316h72" stroke="#b99cff" stroke-width="2"/>
+</svg>

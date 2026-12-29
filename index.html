@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="FoodieHub - A futuristic 3D online food ordering college mini project by Anil Badiger.">
+  <title>FoodieHub | 3D Online Food Ordering</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Page background glow -->
+  <div class="page-glow glow-one"></div>
+  <div class="page-glow glow-two"></div>
+
+  <!-- Floating navigation -->
+  <header class="site-header">
+    <nav class="navbar" aria-label="Main navigation">
+      <a href="#home" class="logo" aria-label="FoodieHub home">
+        <span class="logo-mark">F</span>
+        <span>Foodie<span>Hub</span></span>
+      </a>
+
+      <!-- CSS-only mobile menu -->
+      <input type="checkbox" id="menu-toggle" class="menu-toggle">
+      <label for="menu-toggle" class="menu-button" aria-label="Open navigation">
+        <span></span><span></span><span></span>
+      </label>
+
+      <div class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#menu">Menu</a>
+        <a href="#offers">Offers</a>
+        <a href="#order">Order Now</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <a href="#order" class="cart-button" aria-label="Go to ordering section">
+        <span aria-hidden="true">&#128722;</span>
+        <span class="cart-count">3</span>
+      </a>
+    </nav>
+  </header>
+
+  <!-- Hero section -->
+  <main>
+    <section id="home" class="hero section">
+      <div class="hero-orb orb-one"></div>
+      <div class="hero-orb orb-two"></div>
+      <div class="hero-content reveal">
+        <p class="eyebrow">Premium food delivery experience</p>
+        <h1>Discover Delicious Food, <span>Delivered Fresh!</span></h1>
+        <p class="hero-subtitle">Your Favourite Food, Just One Click Away.</p>
+        <p class="hero-description">Freshly prepared meals, premium ingredients and lightning-fast delivery — all in one futuristic food experience.</p>
+        <div class="hero-actions">
+          <a href="#order" class="btn btn-primary">Order Now <span>&#8594;</span></a>
+          <a href="#menu" class="btn btn-secondary">Explore Menu</a>
+        </div>
+        <div class="hero-trust">
+          <span>&#9733; 4.9 Rating</span>
+          <span>&#10003; Fresh Daily</span>
+          <span>&#10003; Fast Delivery</span>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="offer-badge">
+          <strong>20%</strong>
+          <span>Special Offer</span>
+        </div>
+        <div class="food-stage">
+          <div class="stage-ring ring-one"></div>
+          <div class="stage-ring ring-two"></div>
+          <img src="images/burger.png" alt="Large floating gourmet burger" class="hero-food">
+          <span class="ingredient ingredient-one">●</span>
+          <span class="ingredient ingredient-two">◆</span>
+          <span class="ingredient ingredient-three">✦</span>
+          <span class="ingredient ingredient-four">●</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- About section -->
+    <section id="about" class="section about-section">
+      <div class="section-heading reveal">
+        <p class="eyebrow">About FoodieHub</p>
+        <h2>Food That Feels <span>Extraordinary</span></h2>
+        <p>We combine culinary passion, modern technology and reliable delivery to make every meal memorable.</p>
+      </div>
+
+      <div class="about-grid">
+        <article class="about-card glass-card reveal">
+          <div class="feature-icon">&#127793;</div>
+          <h3>Fresh Ingredients</h3>
+          <p>Selected daily for freshness, taste and quality.</p>
+        </article>
+        <article class="about-card glass-card reveal">
+          <div class="feature-icon">&#128104;&#8205;&#127859;</div>
+          <h3>Professional Chefs</h3>
+          <p>Skilled culinary experts prepare every dish with care.</p>
+        </article>
+        <article class="about-card glass-card reveal">
+          <div class="feature-icon">&#128663;</div>
+          <h3>Fast Delivery</h3>
+          <p>Smart delivery routing brings food to you quickly.</p>
+        </article>
+        <article class="about-card glass-card reveal">
+          <div class="feature-icon">&#128150;</div>
+          <h3>Customer Satisfaction</h3>
+          <p>Friendly service and delicious quality in every order.</p>
+        </article>
+      </div>
+
+      <div class="stats-grid">
+        <article class="stat-card reveal"><strong>50+</strong><span>Food Items</span></article>
+        <article class="stat-card reveal"><strong>20+</strong><span>Expert Chefs</span></article>
+        <article class="stat-card reveal"><strong>5,000+</strong><span>Happy Customers</span></article>
+        <article class="stat-card reveal"><strong>24/7</strong><span>Service</span></article>
+      </div>
+    </section>
+
+    <!-- Food menu section -->
+    <section id="menu" class="section menu-section">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Our Premium Menu</p>
+        <h2>Choose Your <span>Favourite</span></h2>
+        <p>Explore handcrafted dishes across four delicious categories.</p>
+      </div>
+
+      <div class="category-title"><span>Burger Collection</span></div>
+      <div class="menu-grid">
+        <article class="food-card reveal">
+          <div class="food-image-wrap"><img src="images/burger.png" alt="Classic Burger"><span class="rating">&#9733; 4.8</span></div>
+          <div class="food-card-content"><h3>Classic Burger</h3><p>Fresh bun, crispy patty, lettuce and signature sauce.</p><div class="food-footer"><strong>₹99</strong><a href="#order" class="add-button">Add to Cart</a></div></div>
+        </article>
+        <article class="food-card reveal">
+          <div class="food-image-wrap"><img src="images/burger.png" alt="Cheese Burger"><span class="rating">&#9733; 4.9</span></div>
+          <div class="food-card-content"><h3>Cheese Burger</h3><p>Loaded with creamy cheese, fresh vegetables and sauce.</p><div class="food-footer"><strong>₹129</strong><a href="#order" class="add-button">Add to Cart</a></div></div>
+        </article>
+        <article class="food-card reveal">
+          <div class="food-image-wrap"><img src="images/burger.png" alt="Chicken Burger"><span class="rating">&#9733; 4.7</span></div>
+          <div class="food-card-content"><h3>Chicken Burger</h3><p>Juicy grilled chicken, crisp lettuce and smoky mayo.</p><div class="food-footer"><strong>₹149</strong><a href="#order" class="add-button">Add to Cart</a></div></div>
+        </article>
+      </div>
+
+      <div class="category-title"><span>Pizza Collection</span></div>
+      <div class="menu-grid">
+        <article class="food-card reveal">
+          <div class="food-image-wrap"><img src="images/pizza.png" alt="Margherita Pizza"><span class="rating">&#9733; 4.8</span></div>
+          <div class="food-card-content"><h3>Margherita Pizza</h3><p>Classic tomato sauce, mozzarella and fresh basil.</p><div class="food-footer"><strong>₹199</strong><a href="#order" class="add-button">Add to Cart</a></div></div>
+        </article>
+        <article class="food-card reveal">
+          <div class="food-image-wrap"><img src="images/pizza.png" alt="Farmhouse Pizza"><span class="rating">&#9733; 4.9</span></div>
+          <div class="food-card-content"><h3>Farmhouse Pizza</h3><p>Fresh vegetables, cheese and herbs on a crisp crust.</p><div class="food-footer"><strong>₹249</strong><a href="#order" class="add-button">Add to Cart</a></div></div>
+        </article>
+        <article class="food-card reveal">
+          <div class="food-image-wrap"><img src="images/pizza.png" alt="Cheese Burst Pizza"><span class="rating">&#9733; 5.0</span></div>
+          <div class="food-card-content"><h3>Cheese Burst Pizza</h3><p>Extra cheese, rich sauce and an irresistible crust.</p><div class="food-footer"><strong>₹299</strong><a href="#order" class="add-button">Add to Cart</a></div></div>
+        </article>
+      </div>
+
+      <div class="category-title"><span>Indian Food Collection</span></div>
+      <div class="menu-grid">
+        <article class="food-card reveal">
+          <div class="food-image-wrap"><img src="images/dosa.png" alt="Masala Dosa"><span class="rating">&#9733; 4.8</span></div>
+          <div class="food-card-content"><h3>Masala Dosa</h3><p>Crispy dosa with spiced potato filling and chutneys.</p><div class="food-footer"><strong>₹60</strong><a href="#order" class="add-button">Add to Cart</a></div></div>
+        </article>
+        <article class="food-card reveal">
+          <div class="food-image-wrap"><img src="images/biryani.png" alt="Veg Biryani"><span class="rating">&#9733; 4.9</span></div>
+          <div class="food-card-content"><h3>Veg Biryani</h3><p>Fragrant basmati rice, vegetables and aromatic spices.</p><div class="food-footer"><strong>₹120</strong><a href="#order" class="add-button">Add to Cart</a></div></div>
+        </article>
+        <article class="food-card reveal">
+          <div class="food-image-wrap"><img src="images/biryani.png" alt="Paneer Butter Masala"><span class="rating">&#9733; 4.9</span></div>
+          <div class="food-card-content"><h3>Paneer Butter Masala</h3><p>Soft paneer in creamy tomato gravy with rich spices.</p><div class="food-footer"><strong>₹180</strong><a href="#order" class="add-button">Add to Cart</a></div></div>
+        </article>
+      </div>
+
+      <div class="category-title"><span>Drinks Collection</span></div>
+      <div class="menu-grid">
+        <article class="food-card reveal">
+          <div class="food-image-wrap"><img src="images/drinks.png" alt="Cold Coffee"><span class="rating">&#9733; 4.7</span></div>
+          <div class="food-card-content"><h3>Cold Coffee</h3><p>Chilled coffee blended with milk and smooth cream.</p><div class="food-footer"><strong>₹80</strong><a href="#order" class="add-button">Add to Cart</a></div></div>
+        </article>
+        <article class="food-card reveal">
+          <div class="food-image-wrap"><img src="images/drinks.png" alt="Fresh Juice"><span class="rating">&#9733; 4.8</span></div>
+          <div class="food-card-content"><h3>Fresh Juice</h3><p>Fresh seasonal fruit juice with natural sweetness.</p><div class="food-footer"><strong>₹60</strong><a href="#order" class="add-button">Add to Cart</a></div></div>
+        </article>
+        <article class="food-card reveal">
+          <div class="food-image-wrap"><img src="images/drinks.png" alt="Milkshake"><span class="rating">&#9733; 4.9</span></div>
+          <div class="food-card-content"><h3>Milkshake</h3><p>Thick, creamy and chilled premium milkshake.</p><div class="food-footer"><strong>₹100</strong><a href="#order" class="add-button">Add to Cart</a></div></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Main ordering section -->
+    <section id="order" class="section order-section">
+      <div class="order-orb order-orb-one"></div>
+      <div class="order-orb order-orb-two"></div>
+      <div class="order-layout">
+        <div class="order-visual reveal">
+          <p class="eyebrow">3D Quick Ordering</p>
+          <h2>Your Meal Is <span>Almost Ready!</span></h2>
+          <p>Choose your favourite dish and complete your details. This demonstration form does not process actual orders or payments.</p>
+          <div class="order-food-stage">
+            <div class="order-ring"></div>
+            <img src="images/pizza.png" alt="Floating 3D pizza" class="order-pizza">
+            <span class="order-ingredient oi-one">✦</span>
+            <span class="order-ingredient oi-two">●</span>
+            <span class="order-ingredient oi-three">◆</span>
+          </div>
+        </div>
+
+        <form class="order-form glass-card reveal" action="#" method="get">
+          <div class="form-heading">
+            <p>FoodieHub Express Order</p>
+            <h3>Place Your Order</h3>
+          </div>
+          <div class="form-grid">
+            <label>Customer Full Name<input type="text" name="full-name" placeholder="Enter full name" required></label>
+            <label>Email Address<input type="email" name="email" placeholder="name@example.com" required></label>
+            <label>Mobile Number<input type="tel" name="mobile" placeholder="+91 98765 43210" required></label>
+            <label>Select Food Item
+              <select name="food-item" required>
+                <option value="">Choose a delicious item</option>
+                <optgroup label="Burgers"><option>Classic Burger – ₹99</option><option>Cheese Burger – ₹129</option><option>Chicken Burger – ₹149</option></optgroup>
+                <optgroup label="Pizza"><option>Margherita Pizza – ₹199</option><option>Farmhouse Pizza – ₹249</option><option>Cheese Burst Pizza – ₹299</option></optgroup>
+                <optgroup label="Indian Food"><option>Masala Dosa – ₹60</option><option>Veg Biryani – ₹120</option><option>Paneer Butter Masala – ₹180</option></optgroup>
+                <optgroup label="Drinks"><option>Cold Coffee – ₹80</option><option>Fresh Juice – ₹60</option><option>Milkshake – ₹100</option></optgroup>
+              </select>
+            </label>
+            <label>Food Quantity<input type="number" name="quantity" min="1" max="20" value="1" required></label>
+            <label>Payment Method
+              <select name="payment" required>
+                <option value="">Select payment method</option>
+                <option>Cash on Delivery</option>
+                <option>UPI / Digital Payment</option>
+                <option>Credit / Debit Card</option>
+              </select>
+            </label>
+            <label class="full-width">Delivery Address<textarea name="address" rows="3" placeholder="House, street, area, city and PIN code" required></textarea></label>
+            <label class="full-width">Special Instructions<textarea name="instructions" rows="3" placeholder="Spice level, no onion, extra sauce..."></textarea></label>
+          </div>
+          <button type="submit" class="btn btn-primary place-order">Place Order <span>&#8594;</span></button>
+          <p class="demo-note">Frontend demonstration only — no actual order or payment is processed.</p>
+        </form>
+      </div>
+    </section>
+
+    <!-- Special offers -->
+    <section id="offers" class="section offers-section">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Special Offers</p>
+        <h2>Delicious Deals <span>Made For You</span></h2>
+      </div>
+      <div class="offers-grid">
+        <article class="offer-card reveal"><div class="offer-card-inner"><div class="offer-front"><span class="discount-badge">20% OFF</span><h3>Burgers</h3><p>Classic and cheese burgers at a special price.</p><span class="flip-hint">Hover to flip &#8635;</span></div><div class="offer-back"><h3>Save Big!</h3><p>Use code <strong>BURGER20</strong> on selected burgers.</p><a href="#order" class="btn btn-primary">Claim Offer</a></div></div></article>
+        <article class="offer-card reveal"><div class="offer-card-inner"><div class="offer-front"><span class="discount-badge">BOGO</span><h3>Buy 1 Get 1 Free Pizza</h3><p>Double the flavour with selected pizzas.</p><span class="flip-hint">Hover to flip &#8635;</span></div><div class="offer-back"><h3>Pizza Party!</h3><p>Buy one selected pizza and get another free.</p><a href="#order" class="btn btn-primary">Claim Offer</a></div></div></article>
+        <article class="offer-card reveal"><div class="offer-card-inner"><div class="offer-front"><span class="discount-badge">15% OFF</span><h3>Indian Meals</h3><p>Comforting Indian flavours at better prices.</p><span class="flip-hint">Hover to flip &#8635;</span></div><div class="offer-back"><h3>Meal Deal!</h3><p>Use code <strong>INDIAN15</strong> on selected meals.</p><a href="#order" class="btn btn-primary">Claim Offer</a></div></div></article>
+        <article class="offer-card reveal"><div class="offer-card-inner"><div class="offer-front"><span class="discount-badge">FREE</span><h3>Free Delivery</h3><p>Selected orders delivered with zero delivery fee.</p><span class="flip-hint">Hover to flip &#8635;</span></div><div class="offer-back"><h3>Ride Free!</h3><p>Free delivery on selected orders above ₹299.</p><a href="#order" class="btn btn-primary">Claim Offer</a></div></div></article>
+      </div>
+    </section>
+
+    <!-- Why choose us -->
+    <section class="section why-section">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Why Choose FoodieHub?</p>
+        <h2>Everything You Need For <span>Perfect Food</span></h2>
+      </div>
+      <div class="why-grid">
+        <article class="why-card reveal"><span>01</span><div class="feature-icon">&#127793;</div><h3>Fresh Ingredients</h3><p>Quality ingredients selected fresh every day.</p></article>
+        <article class="why-card reveal"><span>02</span><div class="feature-icon">&#9889;</div><h3>Fast Delivery</h3><p>Quick, reliable delivery at your doorstep.</p></article>
+        <article class="why-card reveal"><span>03</span><div class="feature-icon">&#127942;</div><h3>Best Quality</h3><p>Premium taste and consistent food quality.</p></article>
+        <article class="why-card reveal"><span>04</span><div class="feature-icon">&#8377;</div><h3>Affordable Prices</h3><p>Delicious meals designed to fit every budget.</p></article>
+        <article class="why-card reveal"><span>05</span><div class="feature-icon">&#128104;&#8205;&#127859;</div><h3>Expert Chefs</h3><p>Skilled chefs craft every dish with passion.</p></article>
+        <article class="why-card reveal"><span>06</span><div class="feature-icon">&#128172;</div><h3>24/7 Support</h3><p>Friendly customer support whenever you need it.</p></article>
+      </div>
+    </section>
+
+    <!-- Reviews -->
+    <section class="section reviews-section">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Customer Reviews</p>
+        <h2>Loved By <span>Food Lovers</span></h2>
+      </div>
+      <div class="reviews-grid">
+        <article class="review-card reveal">
+          <img src="https://i.pravatar.cc/150?img=47" alt="Customer Priya Sharma">
+          <div><h3>Priya Sharma</h3><p class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p></div>
+          <p>"The food arrived hot and fresh. The futuristic design made ordering feel fun and easy!"</p>
+        </article>
+        <article class="review-card reveal">
+          <img src="https://i.pravatar.cc/150?img=12" alt="Customer Arjun Patil">
+          <div><h3>Arjun Patil</h3><p class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p></div>
+          <p>"Excellent taste and fast delivery. The cheese burst pizza is my new favourite."</p>
+        </article>
+        <article class="review-card reveal">
+          <img src="https://i.pravatar.cc/150?img=32" alt="Customer Neha Kulkarni">
+          <div><h3>Neha Kulkarni</h3><p class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p></div>
+          <p>"Beautiful website, simple ordering and amazing paneer butter masala. Highly recommended!"</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section contact-section">
+      <div class="contact-layout">
+        <div class="contact-info reveal">
+          <p class="eyebrow">Contact FoodieHub</p>
+          <h2>We Would Love To <span>Hear From You</span></h2>
+          <p>Questions, feedback or support? Send us a message and our team will respond.</p>
+          <div class="contact-detail"><span>&#128205;</span><div><strong>Address</strong><p>Government Polytechnic, Sadalga, Karnataka</p></div></div>
+          <div class="contact-detail"><span>&#128222;</span><div><strong>Phone</strong><p>+91 98765 43210</p></div></div>
+          <div class="contact-detail"><span>&#9993;</span><div><strong>Email</strong><p>hello@foodiehub.demo</p></div></div>
+        </div>
+        <form class="contact-form glass-card reveal" action="#" method="get">
+          <h3>Send a Message</h3>
+          <label>Customer Name<input type="text" name="customer-name" placeholder="Your name" required></label>
+          <label>Email<input type="email" name="contact-email" placeholder="Your email" required></label>
+          <label>Phone Number<input type="tel" name="contact-phone" placeholder="Your phone" required></label>
+          <label>Message<textarea name="message" rows="5" placeholder="How can we help?" required></textarea></label>
+          <button type="submit" class="btn btn-primary">Send Message <span>&#8594;</span></button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div>
+        <a href="#home" class="logo footer-logo"><span class="logo-mark">F</span><span>Foodie<span>Hub</span></span></a>
+        <p>Premium food, fresh flavours and futuristic delivery for every food lover.</p>
+        <div class="socials"><a href="#" aria-label="Facebook">f</a><a href="#" aria-label="Instagram">in</a><a href="#" aria-label="X">x</a><a href="#" aria-label="YouTube">▶</a></div>
+      </div>
+      <div><h3>Quick Links</h3><a href="#home">Home</a><a href="#about">About Us</a><a href="#menu">Food Menu</a><a href="#offers">Offers</a><a href="#contact">Contact</a></div>
+      <div><h3>Food Categories</h3><a href="#menu">Burgers</a><a href="#menu">Pizza</a><a href="#menu">Indian Food</a><a href="#menu">Drinks</a><a href="#order">Order Now</a></div>
+      <div><h3>Contact Info</h3><p>Government Polytechnic, Sadalga</p><p>+91 98765 43210</p><p>hello@foodiehub.demo</p></div>
+    </div>
+    <div class="footer-bottom">
+      <p>Copyright © 2026 FoodieHub. All Rights Reserved.</p>
+      <p>College Mini Project by <strong>Anil Badiger</strong></p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -10,7 +10,7 @@
 
 ## Intro
 
-I am **Anil Badiger**, a Diploma Computer Science and Engineering student at Government Polytechnic, Sadalga. The verified source currently shows my **MediCare Plus 3D Animated Hospital Website**, a responsive HTML5/CSS3 front-end mini project built as a premium international healthcare interface.
+I am **Ramchandra Badiger**, a Diploma Computer Science and Engineering student at Government Polytechnic, Sadalga. The verified source currently shows my **MediCare Plus 3D Animated Hospital Website**, a responsive HTML5/CSS3 front-end mini project built as a premium international healthcare interface.
 
 The project uses floating doctor artwork, 3D cards, glassmorphism, animated medical icons, department pages and a frontend-only appointment demonstration. It is a diploma mini project; the appointment form does not submit or store real appointments.
 
